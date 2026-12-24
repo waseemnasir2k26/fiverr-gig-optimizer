@@ -138,7 +138,7 @@ Checked with the GitHub API on 2026-10-12 (descriptions, file trees, stars at th
 
 | Repo | What it is | Where it differs |
 |---|---|---|
-| [Ahad690/fiverr-gig-optimizer](https://github.com/Ahad690/fiverr-gig-optimizer) | Claude Code skill and plugin with a competition and pricing scoring approach, a contribution dataset and a PRD (MIT) | Similar name, skill-first. A good pick if you want its crowd-sourced dataset. This repo adds an installable offline CLI with a rule-based audit, message lint and fee calculator, and CI-tested code |
+| [Ahad690/fiverr-gig-optimizer](https://github.com/Ahad690/fiverr-gig-optimizer) | Claude Code skill and plugin with a competition and pricing scoring approach, a contribution dataset and a PRD (MIT) | Similar name, skill-first. A good pick if you want its crowd-sourced dataset. This repo adds an installable offline CLI with a rule-based audit, message lint and fee calculator, and locally tested code |
 | [madezmedia/fiverr-gig-optimizer](https://github.com/madezmedia/fiverr-gig-optimizer) | Streamlit web app for gig optimization (MIT) | A hosted-app style tool; last push January 2025 at the time of checking. This repo needs no server, key or UI |
 | Generic ChatGPT/Claude "Fiverr gig prompt" lists | Prompts that write a title and description | Fine for drafting. They do not check your result against character limits, tag rules or package structure, which is what the audit does |
 
@@ -188,5 +188,3 @@ MIT. Use it, change it, sell gigs with it.
 Built by [Waseem Nasir](https://www.skynetjoe.com/?utm_source=github&utm_medium=readme&utm_campaign=fiverr-gig-optimizer) at SkynetLabs — n8n + AI automation for small businesses.
 
 - Hire on Fiverr: https://www.fiverr.com/agencies/skynetjoellc
-- Hire on Upwork: https://www.upwork.com/freelancers/muhammadwaseemnasir
-- Book a free call: https://wa.me/6281316077185

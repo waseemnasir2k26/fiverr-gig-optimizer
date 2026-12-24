@@ -132,18 +132,6 @@ Seven categories, 100 points: title 20, tags 15, description 15, packages 20, FA
 
 **Can I audit several gigs at once?** Yes. Point `audit` at a `gig-config.json` with a `gigs` list and every gig is scored.
 
-## Honest comparison with other open-source Fiverr tools
-
-Checked with the GitHub API on 2026-10-12 (descriptions, file trees, stars at that time). We did not run the other tools.
-
-| Repo | What it is | Where it differs |
-|---|---|---|
-| [Ahad690/fiverr-gig-optimizer](https://github.com/Ahad690/fiverr-gig-optimizer) | Claude Code skill and plugin with a competition and pricing scoring approach, a contribution dataset and a PRD (MIT) | Similar name, skill-first. A good pick if you want its crowd-sourced dataset. This repo adds an installable offline CLI with a rule-based audit, message lint and fee calculator, and locally tested code |
-| [madezmedia/fiverr-gig-optimizer](https://github.com/madezmedia/fiverr-gig-optimizer) | Streamlit web app for gig optimization (MIT) | A hosted-app style tool; last push January 2025 at the time of checking. This repo needs no server, key or UI |
-| Generic ChatGPT/Claude "Fiverr gig prompt" lists | Prompts that write a title and description | Fine for drafting. They do not check your result against character limits, tag rules or package structure, which is what the audit does |
-
-If one of these fits you better, use it. They can be combined: write with a skill, then run `fiverr-gig audit` over the output.
-
 ## Using it with Claude Code
 
 Open Claude Code in this folder and run `/fiverr-optimize`. It collects your services, researches combo niches, writes `gig-config.json`, runs `fiverr-gig audit` and fixes the findings, then builds the HTML catalog and PDFs. `/fiverr-audit` audits one existing gig; `/fiverr-message-lint` checks a message before you send it.
